@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "yarn generate && next dev",
-    "build": "yarn generate && next build",
-    "start": "next start",
+    "dev": "node init && yarn generate && next dev",
+    "build": "node init && yarn generate && next build",
+    "start": "node init && next start",
     "lint": "next lint",
     "generate": "node scripts/generate-content.mjs",
     "sitemap": "node scripts/generate-sitemap.mjs"
